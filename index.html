@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="az">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sadə Chat Tətbiqi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h2>💬 Sadə Chat Tətbiqi</h2>
+
+    <button onclick="toggleDarkMode()">Thema</button>
+
+    <br><br>
+
+    <input type="text" id="username" placeholder="Adınızı daxil edin">
+    <br><br>
+
+<input type="file" id="profileImage" accept="image/*">
+
+<br><br>
+
+    <br><br>
+
+    <div id="chat-box"></div>
+    <p>Göndərilən mesaj sayı: <span id="messageCount">0</span></p>
+
+    <br>
+
+    <input type="text" id="message" placeholder="Mesaj yazın...">
+
+    <button onclick="sendMessage()">Send</button>
+
+    <br><br>
+
+    <button onclick="clearChat()">Deleteall</button>
+
+    <script type="module" src="script.js"></script>
+
+</body>
+
+</html>

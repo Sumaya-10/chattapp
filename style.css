@@ -1,0 +1,106 @@
+body{
+
+    font-family: Arial;
+    
+    background:#f0f2f5;
+    
+    text-align:center;
+    
+    }
+    
+    #chat-box{
+    
+    width:400px;
+    
+    height:250px;
+    
+    background:white;
+    
+    border-radius:10px;
+    
+    margin:auto;
+    
+    overflow-y:scroll;
+    
+    padding:15px;
+    
+    box-shadow:0 0 10px gray;
+    
+    }
+    
+    input{
+    
+    width:250px;
+    
+    padding:10px;
+    
+    border-radius:5px;
+    
+    border:1px solid gray;
+    
+    }
+    
+    button{
+    
+    padding:10px;
+    
+    border:none;
+    
+    background:#4CAF50;
+    
+    color:white;
+    
+    border-radius:5px;
+    
+    cursor:pointer;
+    
+    }
+    
+    button:hover{
+    
+    background:#45a049;
+    
+    }
+    .dark-mode{
+        background:#1e1e1e;
+        color:white;
+        }
+        
+        .dark-mode #chat-box{
+        background:#2c2c2c;
+        color:white;
+        }
+        
+        .dark-mode input{
+        background:#333;
+        color:white;
+        border:1px solid gray;
+        }
+        
+        .dark-mode button{
+        background:#555;
+        color:white;
+        }
+        .dark-mode .my-message{
+            background:#9be7a1 !important;
+            color:black !important;
+            }
+            
+            .dark-mode .other-message{
+            background:#d6d6d6 !important;
+            color:rgb(0, 0, 0) !important;
+            }
+            .dark-mode #chat-box p{
+                color:black !important;
+                }
+                
+                .dark-mode .my-message{
+                color:black !important;
+                }
+                
+                .dark-mode .other-message{
+                color:black !important;
+                }
+                #profileImage{
+                    width:250px;
+                }
